@@ -1,0 +1,27 @@
+<settings>
+    <global>
+        <X>0</X>
+        <Y>0</Y>
+        <Opacity>75</Opacity>
+        <ShowPC>true</ShowPC>
+        <ColorPC>#FF006FB8</ColorPC>
+        <ShowNPC>true</ShowNPC>
+        <ColorNPC>#FF269D49</ColorNPC>
+        <ShowMob>true</ShowMob>
+        <ColorMob>#FFED1A20</ColorMob>
+        <ShowMarker>true</ShowMarker>
+        <ColorMarker>#FFB646AD</ColorMarker>
+        <ShowTargetLine>true</ShowTargetLine>
+        <Ranges />
+        <Scale>1</Scale>
+        <ZoomDefault>-10</ZoomDefault>
+    </global>
+    <Kalitzo>
+        <X>1312</X>
+        <Y>26</Y>
+    </Kalitzo>
+    <Kalitzio>
+        <X>1341</X>
+        <Y>699</Y>
+    </Kalitzio>
+</settings>
